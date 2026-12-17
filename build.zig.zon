@@ -71,7 +71,7 @@
     .paths = .{
         "build.zig",
         "build.zig.zon",
-        "src",
+        "examples",
         // For example...
         //"LICENSE",
         //"README.md",
