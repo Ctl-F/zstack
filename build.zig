@@ -49,7 +49,7 @@ pub fn build(b: *std.Build) void {
         .root_module = web,
     });
 
-    webExec.rdynamic = false;
+    webExec.rdynamic = true;
     webExec.entry = .disabled;
 
     const engine = b.addExecutable(.{
